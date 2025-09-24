@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #eee;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #202020;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1db954;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav input[type="text"] {
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 250px;
+}
+
+nav button {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #1db954;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+    background-color: #17a144;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+}
+
+.search-container input {
+    padding: 10px;
+    margin-right: 10px;
+}
+
+.search-container button {
+    padding: 10px;
+}
+
+.contact-link {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #1db954;
+    font-weight: bold;
+}
+
+.contact-link:hover {
+    color: #3e8e41;
+}
+
+/* Estilo para la sección de contacto */
+.contact-section {
+    display: none;
+    background-color: #f1f1f1;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+#contact:target {
+    display: block;
+}
+
+.games-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.game-card {
+    background-color: #292929;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.6);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: scale(1.05);
+}
+
+.game-card img {
+    width: 100%;
+    display: block;
+}
+
+.game-info {
+    padding: 10px;
+}
+
+.game-title {
+    font-size: 18px;
+    margin: 0 0 5px 0;
+}
+
+.game-price {
+    color: #1db954;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #202020;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 30px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Estilo para la sección de contacto */
+.contact-section {
+    display: none;
+    background-color: #f1f1f1;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.contact-section.visible {
+    display: block;
+}
+
+.corner-contact {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    color: #1db954;
+    font-weight: bold;
+    background: rgba(0,0,0,0.6);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    z-index: 1000;
+}
+
+html, body {
+    height: 100%;           /* Que ocupe toda la altura de la ventana */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Colocar header, main, footer en columna */
+}
+
+main {
+    flex: 1;                /* Empuja el footer hacia abajo */
+}
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 18px;
+    color: #ccc;
+    padding: 20px;
+}
